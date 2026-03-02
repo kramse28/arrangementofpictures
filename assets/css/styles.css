@@ -1,0 +1,22 @@
+* {
+    box-sizing: border-box;
+    background-color: rgb(189, 228, 180);
+}
+html, body {
+    height: 100%;
+    margin: 0;
+}
+.flowerimages{
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    align-content: space-evenly;    /* vertical spacing */
+    min-height: 100vh;
+    padding: 40px;                  /* 🔹 space from edges */
+    gap: 20px;                       /* spacing between images */
+    background-color: rgb(189, 228, 180);
+}
+.flowerimages img {
+    width: 20%;   /* 4 images per row (20% each + gaps) */
+    margin: 0;    /* no extra margin */
+}
